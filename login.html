@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - 3rd Web Gaming</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="auth-page">
+    <div id="login-loader" class="login-loader">
+        <div class="loader-content">
+            <div class="spinner"></div>
+            <p>Connecting to <span id="provider-name"></span>...</p>
+        </div>
+    </div>
+
+    <div class="auth-container">
+        <div class="auth-card fade-in">
+            <div class="auth-header">
+                <a href="index.html" class="back-link"><i class="fas fa-arrow-left"></i> Back to Home</a>
+                <div class="logo"><span class="highlight">3RD</span>WEB</div>
+                <h1>Welcome <span class="highlight">Back</span></h1>
+                <p>Login to your account to continue your journey.</p>
+            </div>
+
+            <div class="social-auth-expanded">
+                <button class="social-btn-long discord" onclick="simulateSocialLogin('Discord')">
+                    <i class="fab fa-discord"></i>
+                    <span>Quick Login with Discord</span>
+                </button>
+                <button class="social-btn-long google" onclick="simulateSocialLogin('Google')">
+                    <i class="fab fa-google"></i>
+                    <span>Quick Login with Google</span>
+                </button>
+            </div>
+
+            <div class="auth-divider">
+                <span>Or use email</span>
+            </div>
+            
+            <form class="auth-form">
+                <div class="form-group">
+                    <label for="email">Email / Username</label>
+                    <div class="input-wrapper">
+                        <i class="fas fa-user"></i>
+                        <input type="text" id="email" placeholder="Enter your credentials" required>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <div class="input-wrapper">
+                        <i class="fas fa-lock"></i>
+                        <input type="password" id="password" placeholder="••••••••" required>
+                        <i class="fas fa-eye toggle-password" onclick="togglePassword('password')"></i>
+                    </div>
+                    <a href="#" class="forgot-password">Forgot Password?</a>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-block">Authorize Access</button>
+                <div class="error-msg" id="error-msg" style="color: #ff4d4d; font-size: 0.85rem; text-align: center; margin-top: 15px; display: none;"></div>
+            </form>
+
+            <p class="auth-footer">
+                Don't have an account? <a href="signup.html" class="highlight">Sign Up Now</a>
+            </p>
+        </div>
+    </div>
+
+    <div class="auth-bg-overlay"></div>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3rd Web Gaming - Experience the Future</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">
+                <span class="highlight">3RD</span>WEB
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#games">Games</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#leaderboard">Rankings</a></li>
+                <li><a href="#news">News</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="login.html" class="btn btn-secondary">Login</a>
+                <a href="signup.html" class="btn btn-primary">Join Now</a>
+            </div>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content container">
+                <h1 class="fade-in">Unleash the <span class="highlight">Next Gen</span></h1>
+                <p class="fade-in delay-1">Experience the 3rd design revolution in gaming. Immersive worlds, competitive play, and a community like no other.</p>
+                <div class="hero-btns fade-in delay-2">
+                    <a href="signup.html" class="btn btn-primary btn-lg">Explore Games</a>
+                    <a href="#" class="btn btn-outline btn-lg" id="watch-trailer">Watch Trailer</a>
+                </div>
+            </div>
+            <div class="hero-overlay"></div>
+        </section>
+
+        <!-- Video Modal -->
+        <div id="video-modal" class="modal">
+            <div class="modal-content">
+                <span class="close-modal">&times;</span>
+                <div class="video-container">
+                    <iframe id="trailer-video" width="560" height="315" src="" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                </div>
+            </div>
+        </div>
+
+        <!-- Featured Games -->
+        <section id="games" class="featured-games container">
+            <div class="section-header">
+                <h2>Featured <span class="highlight">Games</span></h2>
+                <p>Most played titles this week</p>
+            </div>
+            <div class="games-grid">
+                <div class="game-card">
+                    <div class="game-img">
+                        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&q=80&w=600" alt="Cyber Horizon">
+                        <div class="game-rating">4.8</div>
+                    </div>
+                    <div class="game-info">
+                        <h3>Cyber Horizon</h3>
+                        <p>Action • RPG</p>
+                        <a href="#" class="btn btn-sm">Play Now</a>
+                    </div>
+                </div>
+                <div class="game-card">
+                    <div class="game-img">
+                        <img src="https://images.unsplash.com/photo-1552824734-80461676e09e?auto=format&fit=crop&q=80&w=600" alt="Void Walker">
+                        <div class="game-rating">4.5</div>
+                    </div>
+                    <div class="game-info">
+                        <h3>Void Walker</h3>
+                        <p>Adventure • Strategy</p>
+                        <a href="#" class="btn btn-sm">Play Now</a>
+                    </div>
+                </div>
+                <div class="game-card">
+                    <div class="game-img">
+                        <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&q=80&w=600" alt="Neon Strike">
+                        <div class="game-rating">4.9</div>
+                    </div>
+                    <div class="game-info">
+                        <h3>Neon Strike</h3>
+                        <p>Shooter • Multiplayer</p>
+                        <a href="#" class="btn btn-sm">Play Now</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us / Features -->
+        <section id="features" class="features-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Why <span class="highlight">3rd Web</span>?</h2>
+                    <p>Experience gaming with cutting-edge technology</p>
+                </div>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <i class="fas fa-bolt"></i>
+                        <h3>Ultra Low Latency</h3>
+                        <p>Our global server network ensures a lag-free experience for competitive play.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-shield-alt"></i>
+                        <h3>Advanced Security</h3>
+                        <p>Protect your profile and digital assets with our military-grade encryption.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-users"></i>
+                        <h3>Massive Community</h3>
+                        <p>Connect with millions of gamers, join clans, and participate in global events.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-trophy"></i>
+                        <h3>Pro Tournaments</h3>
+                        <p>Win real rewards and gain fame in our monthly sanctioned tournaments.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Leaderboard Section -->
+        <section id="leaderboard" class="leaderboard-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Top <span class="highlight">Rankings</span></h2>
+                    <p>The legends of the 3rd Web arena</p>
+                </div>
+                <div class="leaderboard-table">
+                    <div class="table-header">
+                        <span>Rank</span>
+                        <span>Player</span>
+                        <span>Level</span>
+                        <span>Win Rate</span>
+                        <span>Points</span>
+                    </div>
+                    <div class="table-row">
+                        <span>1</span>
+                        <span><img src="https://i.pravatar.cc/150?u=1" alt="Avatar"> ShadowKiller</span>
+                        <span>99</span>
+                        <span>88%</span>
+                        <span class="highlight">25,400</span>
+                    </div>
+                    <div class="table-row">
+                        <span>2</span>
+                        <span><img src="https://i.pravatar.cc/150?u=2" alt="Avatar"> NeonGhost</span>
+                        <span>95</span>
+                        <span>82%</span>
+                        <span class="highlight">22,150</span>
+                    </div>
+                    <div class="table-row">
+                        <span>3</span>
+                        <span><img src="https://i.pravatar.cc/150?u=3" alt="Avatar"> CyberViper</span>
+                        <span>92</span>
+                        <span>79%</span>
+                        <span class="highlight">19,800</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- News Section -->
+        <section id="news" class="news-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Latest <span class="highlight">Updates</span></h2>
+                </div>
+                <div class="news-grid">
+                    <article class="news-item">
+                        <div class="news-date">May 03, 2026</div>
+                        <h3>Season 3: The Awakening is Now Live!</h3>
+                        <p>New maps, characters, and legendary rewards await in our biggest update yet.</p>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </article>
+                    <article class="news-item">
+                        <div class="news-date">May 01, 2026</div>
+                        <h3>Tournament Finals: Who will be the Champion?</h3>
+                        <p>Join us this weekend for the global championship live stream.</p>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Discord CTA Section -->
+        <section class="discord-cta">
+            <div class="container discord-content">
+                <div class="discord-text">
+                    <h2>Join the <span class="highlight">Discord</span></h2>
+                    <p>Connect with over 50,000+ members, get real-time support, and find your next squad.</p>
+                    <a href="https://discord.gg/XWDbghux" target="_blank" class="btn btn-primary"><i class="fab fa-discord"></i> Join Server</a>
+                </div>
+                <div class="discord-icon-large">
+                    <i class="fab fa-discord"></i>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter -->
+        <section class="newsletter">
+            <div class="container newsletter-content">
+                <h2>Stay in the <span class="highlight">Loop</span></h2>
+                <p>Subscribe to get the latest gaming news and exclusive rewards.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-info">
+                <div class="logo"><span class="highlight">3RD</span>WEB</div>
+                <p>Pushing the boundaries of digital entertainment with cutting-edge design and immersive experiences.</p>
+                <div class="social-links">
+                    <a href="https://discord.gg/XWDbghux" target="_blank"><i class="fab fa-discord"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-twitch"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Support</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Games</h4>
+                <ul>
+                    <li><a href="#">Cyber Horizon</a></li>
+                    <li><a href="#">Void Walker</a></li>
+                    <li><a href="#">Neon Strike</a></li>
+                    <li><a href="#">All Games</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 3rd Web Gaming. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

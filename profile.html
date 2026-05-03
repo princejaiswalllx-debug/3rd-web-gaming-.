@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="dashboard-body">
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+        <div class="sidebar-logo">
+            <span class="highlight">3RD</span>WEB
+        </div>
+        <div class="sidebar-links">
+            <p onclick="window.location.href='index.html'"><i class="fas fa-home"></i> Home</p>
+            <p class="active"><i class="fas fa-user"></i> Profile</p>
+            <p><i class="fas fa-cog"></i> Settings</p>
+            <p onclick="logout()"><i class="fas fa-door-open"></i> Logout</p>
+        </div>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div class="main-content">
+        <!-- PROFILE CARD -->
+        <div class="dashboard-card profile-info-card fade-in">
+            <img id="dashboard-avatar" src="https://i.pravatar.cc/100" alt="Avatar">
+            <div class="profile-details">
+                <h3 id="dashboard-username">Gamer</h3>
+                <p>Welcome back 👋</p>
+            </div>
+        </div>
+
+        <!-- DASHBOARD GRID -->
+        <div class="dashboard-grid">
+            <div class="dashboard-card fade-in delay-1">
+                <h3><i class="fas fa-fire highlight"></i> Stats</h3>
+                <div class="stat-line">
+                    <span>Level:</span>
+                    <span class="highlight">5</span>
+                </div>
+                <div class="stat-line">
+                    <span>XP:</span>
+                    <span class="highlight">1200</span>
+                </div>
+            </div>
+
+            <div class="dashboard-card fade-in delay-2">
+                <h3><i class="fas fa-gamepad highlight"></i> Activity</h3>
+                <div class="stat-line">
+                    <span>Last login:</span>
+                    <span>Today</span>
+                </div>
+                <div class="stat-line">
+                    <span>Status:</span>
+                    <span style="color: #00ff88;">Active</span>
+                </div>
+            </div>
+
+            <div class="dashboard-card fade-in delay-3">
+                <h3><i class="fas fa-robot highlight"></i> AI Assistant</h3>
+                <p>Hello! I'm your AI assistant 🚀</p>
+                <button onclick="aiGreet()" class="btn btn-primary btn-sm" style="margin-top: 15px;">Talk</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Load user data
+        const user = JSON.parse(localStorage.getItem('currentUser')) || JSON.parse(localStorage.getItem('user'));
+        if (user) {
+            document.getElementById('dashboard-username').textContent = user.username;
+            document.getElementById('dashboard-avatar').src = `https://i.pravatar.cc/100?u=${user.username}`;
+        } else {
+            window.location.href = 'login.html';
+        }
+
+        function logout() {
+            localStorage.removeItem('currentUser');
+            window.location.href = "index.html";
+        }
+
+        function aiGreet() {
+            alert("Hey " + (user ? user.username : 'Gamer') + "! Welcome back 😎");
+        }
+    </script>
+</body>
+</html>
